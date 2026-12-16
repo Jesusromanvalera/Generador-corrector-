@@ -1,0 +1,30 @@
+APLICACIÓN INSTALABLE (PWA) · Generador de correctores
+
+Contenido
+  index.html             el generador de correctores
+  sw.js                  service worker (caché para usarlo sin conexión)
+  manifest.webmanifest   datos de la aplicación instalable
+  icon-192.png, icon-512.png, apple-touch-icon.png   iconos
+
+Cómo instalarla
+  1. Sube TODOS los archivos a una misma carpeta de tu web. Tiene que servirse por HTTPS (Netlify Drop, GitHub Pages, Cloudflare Pages o tu hosting).
+     Si alojas varias (el generador y varios correctores), cada una va en SU PROPIA carpeta: así no se pisan.
+  2. Abre la dirección en Safari (iPhone/iPad): botón Compartir › «Añadir a pantalla de inicio».
+     En Chrome o Edge (ordenador o Android): botón «Instalar» de la propia aplicación o el icono de instalar de la barra de direcciones.
+  3. La primera vez, con conexión, usa una entrega en imagen (OCR), otra en PDF y otra en Word: así el navegador descarga y guarda esas bibliotecas.
+     El texto pegado y los .docx/.odt no necesitan bibliotecas externas.
+  4. A partir de ahí debería abrirse y funcionar sin conexión.
+
+Probarla en tu ordenador
+  En la carpeta: python3 -m http.server 8080  y abre http://localhost:8080 (localhost cuenta como seguro).
+
+Actualizar
+  Sustituye los archivos por los nuevos (todos). La versión nueva se instala sola y se ve al cerrar la aplicación y volver a abrirla.
+
+Avisos
+  · Abrir index.html directamente desde el disco (file://) funciona como página normal, pero no se puede instalar.
+  · Safari puede borrar los datos de sitios que no se usan durante semanas: si ocurre, ábrela una vez con conexión.
+  · El proyecto en curso se guarda en el propio navegador; usa «Guardar proyecto (.json)» como copia de seguridad.
+  · En iPhone, las descargas desde una aplicación instalada pueden comportarse distinto que en Safari (se abren en una hoja para guardar o compartir).
+
+Creado por Jesús Román · corrección por reglas fijas, sin IA ni envío de datos.
