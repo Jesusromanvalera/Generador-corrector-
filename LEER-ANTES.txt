@@ -1,1 +1,0 @@
-El modelo spa.traineddata.gz se descarga con descargar-dependencias.sh.
